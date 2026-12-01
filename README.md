@@ -1,6 +1,6 @@
 # 🗺️NickRibeiro
 
-**'Desenvolvedor Full Stack em formação | Estudante de Análise e Desenvolvimento de Sistemas'**
+**Desenvolvedor Full Stack em formação | Estudante de Análise e Desenvolvimento de Sistemas**
 
 💻 Transformando aprendizado em projetos e ideias em soluções através da tecnologia.
 
