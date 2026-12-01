@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./assets/banner.png.png" width="100%" alt="Banner Nick Ribeiro">
+</div>
 # 🗺️NickRibeiro
 
 **'Desenvolvedor Full Stack em formação | Estudante de Análise e Desenvolvimento de Sistemas'**
